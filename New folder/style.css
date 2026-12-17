@@ -1,0 +1,22 @@
+#main-div{
+    display: inline-flex;
+}
+.allbox{
+    background-color: aqua;
+    width: 30%;
+    border: 2px solid black;
+    padding: 30px;
+    margin: 20px;
+}
+#box1{
+    background-color: cadetblue;
+}
+#box2{
+    background-color: rgb(226, 133, 172);
+}
+#box3{
+    background-color: rgb(209, 200, 74);
+}
+#box4{
+    background-color: rgb(230, 124, 38);
+}

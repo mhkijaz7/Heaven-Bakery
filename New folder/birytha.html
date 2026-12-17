@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nimra</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff4d6d,#ff9a9e,#ffd166);
+    color:white;
+}
+
+.card{
+    padding:25px;
+    width:85%;
+    max-width:350px;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+h1{
+    font-size:32px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#ff4d6d;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    font-size:18px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎂 Happy Birthday Nimra 🎂</h1>
+
+    <p>May your day be filled with happiness, smiles, and beautiful memories. ✨</p>
+
+    <button onclick="showWish()">Open Surprise 🎁</button>
+
+    <p id="msg"></p>
+</div>
+
+<script>
+function showWish(){
+    document.getElementById("msg").innerHTML =
+    "💖 Dear Nimra, may all your dreams come true. Have an amazing birthday! 🎉";
+}
+</script>
+
+</body>
+</html>
